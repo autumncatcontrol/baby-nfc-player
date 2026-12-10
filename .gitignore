@@ -1,0 +1,6 @@
+runtime/
+artifacts/
+.env
+__pycache__/
+.DS_Store
+firmware/nfc-player/secrets.h

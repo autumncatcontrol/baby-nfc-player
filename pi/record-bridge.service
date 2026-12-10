@@ -1,0 +1,15 @@
+[Unit]
+Description=NFC Record Player Bridge (Music Assistant)
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=uno
+WorkingDirectory=/home/uno/record-player
+ExecStart=/home/uno/atv/bin/python /home/uno/record-player/bridge.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
