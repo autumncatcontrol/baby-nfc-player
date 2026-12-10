@@ -1,0 +1,118 @@
+.gitignore
+  h_61281d7158529e 1-6
+AGENTS.md
+  h_61281d7158529e 1-9
+README.md
+  h_61281d7158529e 1-111
+bridge/README.md
+  h_61281d7158529e 1-82
+bridge/bridge.py
+  h_61281d7158529e 1-376
+bridge/cards.example.json
+  h_61281d7158529e 1-5
+bridge/config.example.json
+  h_61281d7158529e 1-8
+bridge/record-bridge.service
+  h_61281d7158529e 1-15
+compose.yaml
+  h_61281d7158529e 1-19
+config/homeassistant/automations.yaml
+  h_61281d7158529e 1
+config/homeassistant/configuration.yaml
+  h_61281d7158529e 1-3
+config/homeassistant/scripts.yaml
+  h_61281d7158529e 1-54
+covers/make_covers.py
+  h_61281d7158529e 1-176
+covers/make_single.py
+  h_61281d7158529e 1-32
+diagrams/.$nfc-homepod-dataflow.drawio.bkp
+  h_61281d7158529e 1-2
+diagrams/nfc-homepod-dataflow.drawio
+  h_61281d7158529e 1-394
+diagrams/nfc-homepod-dataflow.svg
+  h_61281d7158529e 1-69
+docs/bringup-steps.md
+  h_61281d7158529e 1-203
+docs/debug-plan.md
+  h_61281d7158529e 1-83
+docs/hardware-debug.md
+  h_61281d7158529e 1-85
+docs/motors.md
+  h_61281d7158529e 1-74
+docs/next-steps.md
+  h_61281d7158529e 1-196
+docs/project-context.md
+  h_61281d7158529e 1-80
+docs/raspberry-pi-migration.md
+  h_61281d7158529e 1-34
+docs/tonight-quickstart.md
+  h_61281d7158529e 1-123
+docs/validation-plan.md
+  h_61281d7158529e 1-31
+firmware/nfc-player/nfc-player.ino
+  h_61281d7158529e 1-206
+firmware/nfc-player/secrets.example.h
+  h_61281d7158529e 1-4
+firmware/test/motor_pwm_sweep/motor_pwm_sweep.ino
+  h_61281d7158529e 1-42
+models/body.stl
+  h_61281d7158529e 1-22346
+models/bottom.stl
+  h_61281d7158529e 1-10978
+models/box_v1.scad
+  h_61281d7158529e 1-133
+models/box_v2.scad
+  h_61281d7158529e 1-99
+models/box_v3.scad
+  h_61281d7158529e 1-145
+models/box_v4.scad
+  h_61281d7158529e 1-161
+models/exploded.scad
+  h_61281d7158529e 1-6
+models/flange.stl
+  h_61281d7158529e 1-18818
+models/out_body.scad
+  h_61281d7158529e 1-2
+models/out_bottom.scad
+  h_61281d7158529e 1-2
+models/out_flange.scad
+  h_61281d7158529e 1-2
+pi/card_trigger.py
+  h_61281d7158529e 1-75
+pi/motor_test.py
+  h_61281d7158529e 1-24
+pi/record-bridge.service
+  h_61281d7158529e 1-15
+pi/record-trigger.service
+  h_61281d7158529e 1-15
+tests/test_dev_workflow.py
+  h_61281d7158529e 1-67
+tools/add_hardware_diagram.py
+  h_61281d7158529e 1-60
+tools/configure-vm-proxy.sh
+  h_61281d7158529e 1-29
+tools/dev.sh
+  h_61281d7158529e 1-149
+tools/linux.sh
+  h_61281d7158529e 1-25
+tools/preflight.py
+  h_61281d7158529e 1-27
+tools/render_diagram.py
+  h_61281d7158529e 1-39
+tools/repair-network.sh
+  h_61281d7158529e 1-30
+tools/selftest.sh
+  h_61281d7158529e 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fa85791a1d2c521ed3aff06dded4cf8ac761dd57",
+  "prompts": {},
+  "humans": {
+    "h_61281d7158529e": {
+      "author": "bingran.wbr <bingran.wbr@antgroup.com>"
+    }
+  }
+}
