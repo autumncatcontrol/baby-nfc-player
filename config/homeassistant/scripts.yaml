@@ -1,0 +1,54 @@
+nfc_test_play:
+  alias: 小唱片：测试 HomePod 播放
+  description: 选择 Music Assistant 集成提供的播放器，并填入从 MA 获取的媒体 URI。
+  mode: single
+  fields:
+    player_entity:
+      name: MA 播放器
+      required: true
+      selector:
+        entity:
+          integration: music_assistant
+          domain: media_player
+    media_uri:
+      name: 媒体 URI
+      description: 从 MA 的分享或媒体详情复制 URI；首次测试使用已在 MA 成功播放过的单曲。
+      required: true
+      selector:
+        text:
+    volume:
+      name: 起始音量
+      default: 0.15
+      selector:
+        number:
+          min: 0
+          max: 0.4
+          step: 0.01
+  sequence:
+    - action: media_player.volume_set
+      target:
+        entity_id: "{{ player_entity }}"
+      data:
+        volume_level: "{{ volume | default(0.15) | float }}"
+    - action: music_assistant.play_media
+      target:
+        entity_id: "{{ player_entity }}"
+      data:
+        media_id: "{{ media_uri }}"
+        enqueue: replace
+
+nfc_test_pause:
+  alias: 小唱片：测试暂停
+  mode: single
+  fields:
+    player_entity:
+      name: MA 播放器
+      required: true
+      selector:
+        entity:
+          integration: music_assistant
+          domain: media_player
+  sequence:
+    - action: media_player.media_pause
+      target:
+        entity_id: "{{ player_entity }}"

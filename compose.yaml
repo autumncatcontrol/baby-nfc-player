@@ -1,0 +1,19 @@
+name: nfc-record-player
+services:
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:${HA_VERSION:-stable}
+    restart: "no"
+    network_mode: host
+    environment:
+      TZ: Asia/Shanghai
+    volumes:
+      - ./runtime/homeassistant:/config
+  music-assistant:
+    image: ghcr.io/music-assistant/server:${MA_VERSION:-2.10.13}
+    restart: "no"
+    network_mode: host
+    environment:
+      TZ: Asia/Shanghai
+      LOG_LEVEL: info
+    volumes:
+      - ./runtime/music-assistant:/data

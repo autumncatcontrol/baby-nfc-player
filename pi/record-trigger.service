@@ -1,0 +1,15 @@
+[Unit]
+Description=NFC Record Player - card trigger (PN532 -> play + motor)
+After=network-online.target record-bridge.service
+Wants=network-online.target record-bridge.service
+
+[Service]
+Type=simple
+User=uno
+WorkingDirectory=/home/uno/record-player
+ExecStart=/home/uno/nfcall/bin/python /home/uno/record-player/card_trigger.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
