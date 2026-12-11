@@ -1,0 +1,18 @@
+bridge/record-bridge.service
+  h_61281d7158529e 8-9
+pi/record-bridge.service
+  h_61281d7158529e 8-9
+pi/record-trigger.service
+  h_61281d7158529e 8-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "78ebb789bf39bb14a38c9922d19707e60aabf896",
+  "prompts": {},
+  "humans": {
+    "h_61281d7158529e": {
+      "author": "bingran.wbr <bingran.wbr@antgroup.com>"
+    }
+  }
+}
