@@ -1,0 +1,28 @@
+.idea/.gitignore
+  h_61281d7158529e 1-3
+AGENTS.md
+  h_61281d7158529e 1-9
+bridge/bridge.py
+  h_61281d7158529e 32,50
+bridge/config.example.json
+  h_61281d7158529e 3
+bridge/record-bridge.service
+  h_61281d7158529e 8-10
+docs/tonight-quickstart.md
+  h_61281d7158529e 21
+pi/record-bridge.service
+  h_61281d7158529e 8-10
+pi/record-trigger.service
+  h_61281d7158529e 8-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a10a9de60436e78054fc25f500799b02ac02dab3",
+  "prompts": {},
+  "humans": {
+    "h_61281d7158529e": {
+      "author": "bingran.wbr <bingran.wbr@antgroup.com>"
+    }
+  }
+}
