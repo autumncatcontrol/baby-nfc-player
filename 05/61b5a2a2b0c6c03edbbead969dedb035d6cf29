@@ -1,0 +1,26 @@
+docs/tonight-quickstart.md
+  h_61281d7158529e 21
+pi/record-trigger.service
+  h_61281d7158529e 8-10
+bridge/record-bridge.service
+  h_61281d7158529e 8-10
+pi/record-bridge.service
+  h_61281d7158529e 8-10
+bridge/config.example.json
+  h_61281d7158529e 3
+bridge/bridge.py
+  h_61281d7158529e 32,50
+.gitignore
+  h_61281d7158529e 7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0561b5a2a2b0c6c03edbbead969dedb035d6cf29",
+  "prompts": {},
+  "humans": {
+    "h_61281d7158529e": {
+      "author": "bingran.wbr <bingran.wbr@antgroup.com>"
+    }
+  }
+}
