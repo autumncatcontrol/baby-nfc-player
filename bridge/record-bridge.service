@@ -5,9 +5,9 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-User=uno
-WorkingDirectory=/home/uno/record-player
-ExecStart=/home/uno/atv/bin/python /home/uno/record-player/bridge.py
+User=YOUR_USER          # 改成树莓派上的用户名
+WorkingDirectory=%h/record-player
+ExecStart=%h/atv/bin/python %h/record-player/bridge.py
 Restart=always
 RestartSec=5
 

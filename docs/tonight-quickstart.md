@@ -18,7 +18,7 @@ Mac 已发现 Colima v0.10.3 和 Docker CLI。Compose 依赖安装结果见 READ
 ### 现在：只下载准备
 
 ```bash
-cd /Users/uno/CrommaCodeProject/nfc-record-player
+cd ~/CrommaCodeProject/nfc-record-player
 bash tools/dev.sh prepare
 ```
 

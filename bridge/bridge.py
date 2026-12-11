@@ -29,7 +29,7 @@ log = logging.getLogger("bridge")
 
 DEFAULTS = {
     "ma_url": "ws://127.0.0.1:8095/ws",
-    "token_file": "/home/uno/ma-token.txt",
+    "token_file": os.path.expanduser("~/ma-token.txt"),
     "queue_id": "ap2efecd2baf70",
     "port": 8080,
     "search_limit": 5,
@@ -47,7 +47,7 @@ def load_config():
     if os.path.exists(CONFIG_PATH):
         with open(CONFIG_PATH, encoding="utf-8") as f:
             cfg.update(json.load(f))
-    with open(cfg["token_file"], encoding="utf-8") as f:
+    with open(os.path.expanduser(cfg["token_file"]), encoding="utf-8") as f:
         cfg["token"] = f.read().strip()
     return cfg
 

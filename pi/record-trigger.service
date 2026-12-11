@@ -5,9 +5,9 @@ Wants=network-online.target record-bridge.service
 
 [Service]
 Type=simple
-User=uno
-WorkingDirectory=/home/uno/record-player
-ExecStart=/home/uno/nfcall/bin/python /home/uno/record-player/card_trigger.py
+User=YOUR_USER          # 改成树莓派上的用户名
+WorkingDirectory=%h/record-player
+ExecStart=%h/nfcall/bin/python %h/record-player/card_trigger.py
 Restart=always
 RestartSec=5
 

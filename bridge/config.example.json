@@ -1,6 +1,6 @@
 {
   "ma_url": "ws://127.0.0.1:8095/ws",
-  "token_file": "/home/uno/ma-token.txt",
+  "token_file": "~/ma-token.txt",
   "queue_id": "ap2efecd2baf70",
   "port": 8080,
   "search_limit": 5,
