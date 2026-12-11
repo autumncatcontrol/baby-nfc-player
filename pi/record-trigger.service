@@ -5,7 +5,8 @@ Wants=network-online.target record-bridge.service
 
 [Service]
 Type=simple
-User=YOUR_USER          # 改成树莓派上的用户名
+# 改成树莓派上的用户名（例如 User=pi）
+User=YOUR_USER
 WorkingDirectory=%h/record-player
 ExecStart=%h/nfcall/bin/python %h/record-player/card_trigger.py
 Restart=always

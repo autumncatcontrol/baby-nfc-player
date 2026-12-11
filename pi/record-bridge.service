@@ -5,7 +5,8 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-User=YOUR_USER          # 改成树莓派上的用户名
+# 改成树莓派上的用户名（例如 User=pi）
+User=YOUR_USER
 WorkingDirectory=%h/record-player
 ExecStart=%h/atv/bin/python %h/record-player/bridge.py
 Restart=always

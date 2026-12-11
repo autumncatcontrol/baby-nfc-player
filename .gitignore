@@ -4,5 +4,3 @@ artifacts/
 __pycache__/
 .DS_Store
 firmware/nfc-player/secrets.h
-.idea/
-.vscode/
